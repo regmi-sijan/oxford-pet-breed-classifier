@@ -29,6 +29,10 @@ The verified run used 2,946 training photos and 734 validation photos. On the 3,
 
 The loader verifies checksums for the downloaded files and matches the mirrored image IDs against Oxford’s split files. [Oxford-IIIT Pet mirror](https://huggingface.co/datasets/timm/oxford-iiit-pet)
 
+## Cloud deployment
+
+For Streamlit Community Cloud, use `main`, the `hosted/streamlit_app.py` entry point, and Python 3.13. The hosted app uses CPU-only PyTorch. On first startup it downloads the trained classifier from the GitHub release and the pet detector from PyTorch. Visitors can upload photos without installing Python or downloading the training dataset.
+
 ## License and data
 
 The project code uses the [MIT License](LICENSE). Oxford makes the dataset and annotations available under CC BY-SA 4.0. Copyright for the images remains with their original owners. [Oxford-IIIT Pet Dataset and license](https://www.robots.ox.ac.uk/~vgg/data/pets/)
