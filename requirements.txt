@@ -1,0 +1,5 @@
+torch==2.10.0
+torchvision==0.25.0
+streamlit>=1.66,<2
+Pillow>=11,<14
+pyarrow>=12,<27
